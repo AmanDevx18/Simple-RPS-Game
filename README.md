@@ -1,8 +1,8 @@
-🎮 Rock Paper Scissors Game
+# 🎮 Rock Paper Scissors Game
 
 A simple and interactive Rock, Paper, Scissors game built using basic web technologies. Play against the computer and test your luck!
 
-🚀 Features
+# 🚀 Features
 
 🎯 Play Rock, Paper, Scissors against the computer
 
@@ -12,7 +12,7 @@ A simple and interactive Rock, Paper, Scissors game built using basic web techno
 
 🎨 Simple and clean UI
 
-🛠️ Technologies Used
+# 🛠️ Technologies Used
 
 HTML
 
